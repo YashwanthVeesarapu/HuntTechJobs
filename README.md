@@ -1,7 +1,7 @@
 
 # Tech Job Listings
 
-*Updated on Dec 13, 2026*
+*Updated on Dec 14, 2026*
 
 
 <p align="center">
@@ -34,7 +34,7 @@ You can email feedback at [hunt@redsols.com](mailto:hunt@redsols.com).
 
 - Total jobs available: **100**
 - Showing on GitHub: **25**
-- Latest posting: **Dec 12**
+- Latest posting: **Dec 13**
 - Full experience: [hunt.redsols.com](https://hunt.redsols.com)
 
 
@@ -45,9 +45,13 @@ You can email feedback at [hunt@redsols.com](mailto:hunt@redsols.com).
 <tr><th>Job Title</th><th>🏢 Company</th><th>📍 Location</th><th>📅 Date Posted</th><th>Apply</th></tr>
 </thead>
 <tbody>
-<tr style="background-color: #f9f9f9;"><td><b>Mobile Engineer II - iOS</b></td><td>Expedia Group</td><td>Washington - Seattle Campus</td><td>Dec 12</td><td><a href="https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Mobile-Engineer-II---iOS_R-111883" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
-<tr style="background-color: #fff;"><td><b>Software Engineer</b></td><td>University of Chicago</td><td>Chicago, IL</td><td>Dec 12</td><td><a href="https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
-<tr style="background-color: #f9f9f9;"><td><b>Project Associate, Religion, Art, and Provenance</b></td><td>University of Chicago</td><td>Chicago, IL</td><td>Dec 12</td><td><a href="https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Project-Associate--Religion--Art--and-Provenance_JR36085" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
+<tr style="background-color: #f9f9f9;"><td><b>Member of Technical Staff (Application Security Engineer)</b></td><td>Perplexity AI</td><td>United States</td><td>Dec 13</td><td><a href="https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee?ref=redsols" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
+<tr style="background-color: #fff;"><td><b>Azure DevOps  AI Infrastructure Engineer</b></td><td>AXOGEN INC</td><td>Tampa, Florida, United States</td><td>Dec 13</td><td><a href="https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958934002&amp;gh_src=redsols" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
+<tr style="background-color: #f9f9f9;"><td><b>Senior Avionics Test Systems Engineer</b></td><td>Relativity</td><td>Long Beach, California, United States</td><td>Dec 12</td><td><a href="https://boards.greenhouse.io/relativity/jobs/8982353002?gh_jid=8982353002&amp;gh_src=redsols" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
+<tr style="background-color: #fff;"><td><b>Mobile Engineer II - iOS</b></td><td>Expedia Group</td><td>Washington - Seattle Campus</td><td>Dec 12</td><td><a href="https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Mobile-Engineer-II---iOS_R-111883" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
+<tr style="background-color: #f9f9f9;"><td><b>Software Engineer</b></td><td>University of Chicago</td><td>Chicago, IL</td><td>Dec 12</td><td><a href="https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
+<tr style="background-color: #fff;"><td><b>Project Associate, Religion, Art, and Provenance</b></td><td>University of Chicago</td><td>Chicago, IL</td><td>Dec 12</td><td><a href="https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Project-Associate--Religion--Art--and-Provenance_JR36085" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
+<tr style="background-color: #f9f9f9;"><td><b>Director, Global Financial Operations</b></td><td>QUALTRICS LLC D/B/A QUALTRICS</td><td>Dallas, Texas, United States</td><td>Dec 12</td><td><a href="https://www.qualtrics.com/careers/us/en/job/8480126?gh_jid=8480126&amp;gh_src=redsols" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
 <tr style="background-color: #fff;"><td><b>Senior Technical Program Manager, Onboarding, Growth &amp; Yield</b></td><td>COINBASE INC</td><td>Remote - USA</td><td>Dec 12</td><td><a href="https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646&amp;gh_src=redsols" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
 <tr style="background-color: #f9f9f9;"><td><b>Senior Technical Program Manager, CDP &amp; Coinbase for Agents</b></td><td>COINBASE INC</td><td>Remote - USA</td><td>Dec 12</td><td><a href="https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111&amp;gh_src=redsols" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
 <tr style="background-color: #fff;"><td><b>Senior Technical Program Manager, Base &amp; Wallet</b></td><td>COINBASE INC</td><td>Remote - USA</td><td>Dec 12</td><td><a href="https://www.coinbase.com/careers/positions/8198065?gh_jid=8198065&amp;gh_src=redsols" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
@@ -66,10 +70,6 @@ You can email feedback at [hunt@redsols.com](mailto:hunt@redsols.com).
 <tr style="background-color: #f9f9f9;"><td><b>Principal Electrical Engineer, Server Platforms</b></td><td>Oracle</td><td>US</td><td>Dec 12</td><td><a href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/353766" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
 <tr style="background-color: #fff;"><td><b>Intern Conversion - Platform Software Engineer</b></td><td>Oracle</td><td>US</td><td>Dec 12</td><td><a href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/353768" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
 <tr style="background-color: #f9f9f9;"><td><b>Intern Conversion - Application Software Engineer</b></td><td>Oracle</td><td>US</td><td>Dec 12</td><td><a href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/353769" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
-<tr style="background-color: #fff;"><td><b>Portfolio Solutions &amp; Research Support Associate</b></td><td>Chase</td><td>US</td><td>Dec 12</td><td><a href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/job/210808360" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
-<tr style="background-color: #f9f9f9;"><td><b>Technical Program Manager III, WW Sustainability</b></td><td>Amazon</td><td>Seattle, Washington, USA</td><td>Dec 12</td><td><a href="https://www.amazon.jobs/en/jobs/10627478/technical-program-manager-iii-ww-sustainability" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
-<tr style="background-color: #fff;"><td><b>Sr. Technical Program Manager, Silicon NPI, Amazon Leo</b></td><td>Amazon</td><td>San Diego, California, USA</td><td>Dec 12</td><td><a href="https://www.amazon.jobs/en/jobs/10627449/sr-technical-program-manager-silicon-npi-amazon-leo" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
-<tr style="background-color: #f9f9f9;"><td><b>Software Development Engineer, AI/ML, AWS Neuron, Model Inference</b></td><td>Amazon</td><td>Cupertino, California, USA</td><td>Dec 12</td><td><a href="https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference" style="color: #fff; background-color: #007bff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Apply</a></td></tr>
 </tbody>
 </table>
 
